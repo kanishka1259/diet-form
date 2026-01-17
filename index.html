@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Diet Form with BMI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Diet Form</h2>
+
+  <form onsubmit="return false;">
+    <!-- Personal Details -->
+    <label>Name</label>
+    <input type="text" id="name" placeholder="Enter your name" required>
+
+    <label>Age</label>
+    <input type="number" id="age" required>
+
+    <label>Gender</label>
+    <div class="radio-group">
+      <input type="radio" name="gender" value="Male"> Male
+      <input type="radio" name="gender" value="Female"> Female
+    </div>
+
+    <!-- Body Details -->
+    <label>Height (cm)</label>
+    <input type="number" id="height" required>
+
+    <label>Weight (kg)</label>
+    <input type="number" id="weight" required>
+
+    <button onclick="calculateBMI()">Calculate BMI</button>
+
+    <p id="bmiResult"></p>
+    <p id="bmiStatus"></p>
+
+    <!-- Lifestyle -->
+    <label>Activity Level</label>
+    <select id="activity">
+      <option>Sedentary</option>
+      <option>Moderate</option>
+      <option>Active</option>
+    </select>
+
+    <label>Diet Preference</label>
+    <select id="diet">
+      <option>Vegetarian</option>
+      <option>Non-Vegetarian</option>
+      <option>Vegan</option>
+    </select>
+
+    <label>Health Conditions</label>
+    <textarea rows="3" placeholder="Diabetes, BP, Thyroid etc"></textarea>
+
+    <label>Food Allergies</label>
+    <textarea rows="2"></textarea>
+
+    <label>Goal</label>
+    <select>
+      <option>Weight Loss</option>
+      <option>Weight Gain</option>
+      <option>Maintain Weight</option>
+    </select>
+
+    <button class="submit">Submit</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
